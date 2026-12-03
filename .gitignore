@@ -1,0 +1,10 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Word / Editor temporary lock files
+~$*
+*.tmp
+.vscode/
